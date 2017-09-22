@@ -1,1 +1,1 @@
-Welcome to the thingsboard-docs-zh wiki!
+这是thingsboard的中文文档
